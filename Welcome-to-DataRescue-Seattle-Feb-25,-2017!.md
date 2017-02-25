@@ -3,7 +3,7 @@ Please do the following to help us get started:
 1. **Review the [Code of Conduct](https://docs.google.com/document/d/1bmMTOCgzZslkQwy03NoqX4pEFFDFyMoEQDro7h35E7c/edit)**  
 
 1. **Join the Slack**  
-**http://datarefuge.slack.com** and **`#datarescueseattle`** 
+**https://rauchg-slackin-qonsfhhvxs.now.sh/** and **`#datarescueseattle`** 
 
 1. **Read the descriptions of roles on the Data Refuge [workflow site](https://datarefuge.github.io/workflow/)**
   * Seeders - you will need to access some event specific info [here](https://docs.google.com/document/d/1_g8ZTo_-HUfuZNA2HNN0zRMCeKlsDaMbQkDuY3OdyPA/edit) 
