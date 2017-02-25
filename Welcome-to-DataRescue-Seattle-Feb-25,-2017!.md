@@ -1,5 +1,3 @@
-#Thanks for coming. 
-
 Please do the following to help us get started:
 
 1. **Review the [Code of Conduct](https://docs.google.com/document/d/1bmMTOCgzZslkQwy03NoqX4pEFFDFyMoEQDro7h35E7c/edit)**  
