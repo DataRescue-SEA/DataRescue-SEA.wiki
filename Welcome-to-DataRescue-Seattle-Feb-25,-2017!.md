@@ -6,6 +6,9 @@ Please do the following to help us get started:
 **http://archivers-slack.herokuapp.com,** and **`#datarescueseattle`** 
 
 1. **Read the descriptions of roles on the Data Refuge [workflow site](https://datarefuge.github.io/workflow/)**
+  * Seeders - you will need to access some event specific info [here](https://docs.google.com/document/d/1_g8ZTo_-HUfuZNA2HNN0zRMCeKlsDaMbQkDuY3OdyPA/edit) 
+  * Harvesters, Baggers, and Describers - you need an Archivers app invite... see next step
+  * Describers - you need access to CKAN ... hold tight, we'll get you this info in break out groups. 
 
 1. **Sign up for Archivers App through Slack**
   * On Slack... send a DM to `nmweber` or `the_smith` and ask for an invite
