@@ -12,7 +12,7 @@ Please do the following to help us get started:
 
 1. **Request an Archivers App invite through Slack**
   * On Slack... send a DM to `nmweber` or `the_smith` and ask for an invite
-  * Archivers.space is where most harvesters, baggers, and describers will work from: http://www.archivers.space 
+  * [Archivers.space](http://www.archivers.space) is where most harvesters, baggers, and describers will work from... have a look while you're waiting for the invite. 
 
 1. **Keep up with the [Data Rescue Seattle progress spreadsheet](https://docs.google.com/spreadsheets/d/1ZpsmYs3m1LlSzAOyXEO7HlSfl3dfWfNaOPsj0U2pSm0/edit?usp=drivesdk)**
 
