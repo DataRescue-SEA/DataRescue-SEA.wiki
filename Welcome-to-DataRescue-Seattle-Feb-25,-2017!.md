@@ -10,7 +10,7 @@ Please do the following to help us get started:
   * Harvesters, Baggers, and Describers - you need an Archivers app invite... see next step
   * Describers - you need access to CKAN ... hold tight, we'll get you this info in break out groups. 
 
-1. **Sign up for Archivers App through Slack**
+1. **Request an Archivers App invite through Slack**
   * On Slack... send a DM to `nmweber` or `the_smith` and ask for an invite
   * Archivers.space is where most harvesters, baggers, and describers will work from: http://www.archivers.space 
 
