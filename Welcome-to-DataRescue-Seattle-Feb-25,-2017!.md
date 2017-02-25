@@ -1,9 +1,14 @@
-#Thanks for coming. Please do the following to help us get started:
+#Thanks for coming. 
+
+Please do the following to help us get started:
 
 1. **Review the [Code of Conduct](https://docs.google.com/document/d/1bmMTOCgzZslkQwy03NoqX4pEFFDFyMoEQDro7h35E7c/edit)**  
+
 1. **Join the Slack**  
-**http://archivers-slack.herokuapp.com,** and **`#datarescueseattl`** 
+**http://archivers-slack.herokuapp.com,** and **`#datarescueseattle`** 
+
 1. **Read the Data Refuge [workflow site](https://datarefuge.github.io/workflow/)**
+
 1. **Sign up for Archivers App through Slack**
   * Send a DM to `nmweber` or `the_smith` and ask for an invite
   * Archivers.space is where most harvesters, baggers, and describers will work from: http://www.archivers.space 
